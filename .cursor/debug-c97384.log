@@ -1,0 +1,6 @@
+{"sessionId":"c97384","location":"DashboardContext.tsx:load","message":"localStorage loaded","data":{"profileName":"Lovelyn Marquez","hasStoredData":true},"timestamp":1782445016369,"hypothesisId":"B","runId":"post-fix"}
+{"sessionId":"c97384","location":"DashboardContext.tsx:mount","message":"provider ready","data":{"isLoaded":true},"timestamp":1782445016370,"hypothesisId":"C","runId":"post-fix"}
+{"sessionId":"c97384","location":"DashboardContext.tsx:mount","message":"provider ready","data":{"isLoaded":true},"timestamp":1782445091286,"hypothesisId":"C","runId":"post-fix"}
+{"sessionId":"c97384","location":"DashboardContext.tsx:load","message":"localStorage loaded","data":{"profileName":"Lovelyn Marquez","hasStoredData":true},"timestamp":1782445091285,"hypothesisId":"B","runId":"post-fix"}
+{"sessionId":"c97384","location":"DashboardContext.tsx:load","message":"localStorage loaded","data":{"profileName":"Lovelyn Marquez","hasStoredData":true},"timestamp":1782445868379,"hypothesisId":"B","runId":"post-fix"}
+{"sessionId":"c97384","location":"DashboardContext.tsx:mount","message":"provider ready","data":{"isLoaded":true},"timestamp":1782445868380,"hypothesisId":"C","runId":"post-fix"}
